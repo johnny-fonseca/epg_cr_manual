@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz,https://raw.githubusercontent.com/johnny-fonseca/epg_cr_manual/main/epg_manual_cr.xml,http://10.181.117.250:8000/api/xmltv.xml"
 
-#EXTINF:-1 tvg-id="C69.111.tunarr.com" channel-id="C69.111.tunarr.com" CUID="C69.111.tunarr.com" tvg-chno="69" tvg-name="La Caliente TV" tvg-logo="http://10.181.117.250:8000/images/uploads/10cb0527-fdd6-42d0-a90e-10ca47e9e7b6.png" group-title="Auto-Created",La Caliente TV
+#EXTINF:-1 tvg-id="C69.111.tunarr.com" channel-id="C69.111.tunarr.com" CUID="C69.111.tunarr.com" tvg-chno="69" tvg-name="La Caliente TV" tvg-logo="https://raw.githubusercontent.com/johnny-fonseca/epg_cr_manual/main/logos/la_caliente.png" group-title="Auto-Created",La Caliente TV
 http://10.181.117.250:8000/stream/channels/bb297d23-0237-44f4-8201-3ebdf638a7b6?streamMode=hls
 
 #EXTINF:-1 tvg-id="360RFTV.cr@SD" tvg-name="360 RFTV" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://raw.githubusercontent.com/johnny-fonseca/epg_cr_manual/main/logos/360RFTV_cr_SD.png" group-title="General",360 RFTV (576p) [Geo-blocked]
